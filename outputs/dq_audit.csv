@@ -1,0 +1,6 @@
+Check,Records,Status
+Duplicate ticket IDs,5,FLAG
+Missing channel,10,FLAG
+Resolved before opened,10,FLAG
+Still open (no resolution date),337,FLAG
+QA score out of range 0-100,0,PASS

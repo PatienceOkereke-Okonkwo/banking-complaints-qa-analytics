@@ -1,0 +1,9 @@
+category,breaches,cumulative_pct
+Card blocked / declined,144,23.3
+Failed transfer - debited not credited,137,45.4
+Login / OTP issue,119,64.6
+Charges dispute,59,74.2
+ATM dispense error,54,82.9
+Account update / KYC,38,89.0
+Unauthorised transaction (possible fraud),37,95.0
+Reversal delay,31,100.0

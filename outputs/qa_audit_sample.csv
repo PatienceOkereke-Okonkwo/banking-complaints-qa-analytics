@@ -1,0 +1,67 @@
+ticket_id,channel,category,agent_id,sla_breached,qa_score
+CMP010987,ATM,Card blocked / declined,AGT017,1,77
+CMP000493,ATM,Unauthorised transaction (possible fraud),AGT008,1,83
+CMP008945,ATM,Account update / KYC,AGT023,1,69
+CMP001086,ATM,Card blocked / declined,AGT005,1,64
+CMP011022,ATM,Failed transfer - debited not credited,AGT014,1,99
+CMP010219,ATM,Failed transfer - debited not credited,AGT010,0,83
+CMP003365,ATM,Login / OTP issue,AGT040,0,88
+CMP008843,ATM,Failed transfer - debited not credited,AGT028,0,78
+CMP000447,ATM,Reversal delay,AGT038,0,81
+CMP008939,ATM,Reversal delay,AGT026,0,67
+CMP004541,Internet Banking,Login / OTP issue,AGT010,1,81
+CMP001428,Internet Banking,Login / OTP issue,AGT014,1,80
+CMP010231,Internet Banking,Failed transfer - debited not credited,AGT002,1,78
+CMP002374,Internet Banking,Login / OTP issue,AGT033,1,90
+CMP008962,Internet Banking,Charges dispute,AGT003,1,74
+CMP011421,Internet Banking,Failed transfer - debited not credited,AGT002,0,73
+CMP004599,Internet Banking,Charges dispute,AGT040,0,73
+CMP006878,Internet Banking,ATM dispense error,AGT038,0,77
+CMP004040,Internet Banking,Account update / KYC,AGT005,0,68
+CMP003378,Internet Banking,Failed transfer - debited not credited,AGT032,0,77
+CMP004368,Mobile App,Failed transfer - debited not credited,AGT018,1,91
+CMP006013,Mobile App,Failed transfer - debited not credited,AGT021,1,84
+CMP002187,Mobile App,ATM dispense error,AGT013,1,81
+CMP005312,Mobile App,Failed transfer - debited not credited,AGT025,1,70
+CMP010596,Mobile App,Failed transfer - debited not credited,AGT005,1,70
+CMP005380,Mobile App,Failed transfer - debited not credited,AGT035,0,89
+CMP004136,Mobile App,Failed transfer - debited not credited,AGT002,0,73
+CMP004000,Mobile App,Card blocked / declined,AGT013,0,86
+CMP011984,Mobile App,Reversal delay,AGT013,0,84
+CMP008535,Mobile App,Charges dispute,AGT008,0,79
+CMP011009,POS Terminal,Failed transfer - debited not credited,AGT001,1,63
+CMP003538,POS Terminal,Login / OTP issue,AGT004,1,72
+CMP010669,POS Terminal,Card blocked / declined,AGT021,1,83
+CMP005508,POS Terminal,Failed transfer - debited not credited,AGT034,1,80
+CMP002678,POS Terminal,Failed transfer - debited not credited,AGT011,1,88
+CMP003955,POS Terminal,Login / OTP issue,AGT031,0,82
+CMP010712,POS Terminal,Reversal delay,AGT026,0,86
+CMP008260,POS Terminal,Login / OTP issue,AGT025,0,75
+CMP011746,POS Terminal,Charges dispute,AGT024,0,94
+CMP008048,POS Terminal,Account update / KYC,AGT005,0,80
+CMP006550,USSD,ATM dispense error,AGT033,1,92
+CMP003004,USSD,Login / OTP issue,AGT001,1,82
+CMP004852,USSD,Reversal delay,AGT012,1,94
+CMP009132,USSD,Failed transfer - debited not credited,AGT025,1,74
+CMP001564,USSD,Card blocked / declined,AGT002,1,81
+CMP002749,USSD,ATM dispense error,AGT033,0,88
+CMP004284,USSD,Charges dispute,AGT010,0,83
+CMP011861,USSD,Account update / KYC,AGT003,0,75
+CMP006938,USSD,Card blocked / declined,AGT030,0,85
+CMP003027,USSD,ATM dispense error,AGT023,0,82
+CMP005032,Unknown,Charges dispute,AGT031,1,88
+CMP008730,Unknown,Failed transfer - debited not credited,AGT028,0,69
+CMP004121,Unknown,Unauthorised transaction (possible fraud),AGT021,0,82
+CMP003313,Unknown,Card blocked / declined,AGT035,0,74
+CMP011361,Unknown,Charges dispute,AGT031,0,69
+CMP003696,Unknown,Card blocked / declined,AGT025,0,83
+CMP006181,Web Pay,Card blocked / declined,AGT004,1,75
+CMP000245,Web Pay,Login / OTP issue,AGT035,1,84
+CMP010497,Web Pay,Account update / KYC,AGT018,1,78
+CMP007226,Web Pay,Login / OTP issue,AGT033,1,84
+CMP006563,Web Pay,Login / OTP issue,AGT031,1,87
+CMP009615,Web Pay,Failed transfer - debited not credited,AGT031,0,85
+CMP003777,Web Pay,Charges dispute,AGT011,0,75
+CMP010197,Web Pay,ATM dispense error,AGT040,0,70
+CMP006069,Web Pay,Failed transfer - debited not credited,AGT019,0,80
+CMP009753,Web Pay,Unauthorised transaction (possible fraud),AGT012,0,93

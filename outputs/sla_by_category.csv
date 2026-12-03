@@ -1,0 +1,9 @@
+category,tickets,breaches,avg_qa_score,compliance_pct
+Card blocked / declined,1983,144,80.6,92.7
+Login / OTP issue,1643,119,80.5,92.8
+Charges dispute,1186,59,80.4,95.0
+Failed transfer - debited not credited,2935,137,81.1,95.3
+Reversal delay,722,31,80.8,95.7
+Account update / KYC,943,38,80.7,96.0
+Unauthorised transaction (possible fraud),969,37,80.8,96.2
+ATM dispense error,1609,54,80.9,96.6

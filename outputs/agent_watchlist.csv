@@ -1,0 +1,6 @@
+agent_id,tickets,breaches,avg_qa_score,compliance_pct
+AGT002,298,40,73.1,86.6
+AGT001,308,41,72.4,86.7
+AGT005,291,36,72.9,87.6
+AGT004,292,33,72.4,88.7
+AGT003,273,24,72.9,91.2

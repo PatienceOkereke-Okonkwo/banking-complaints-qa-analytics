@@ -1,0 +1,8 @@
+channel,tickets,breaches,avg_qa_score,compliance_pct
+Unknown,10,1,75.4,90.0
+ATM,2014,174,80.8,91.4
+Web Pay,1075,86,81.4,92.0
+USSD,947,42,80.7,95.6
+Internet Banking,2194,95,80.6,95.7
+Mobile App,4101,165,80.6,96.0
+POS Terminal,1649,56,81.2,96.6
